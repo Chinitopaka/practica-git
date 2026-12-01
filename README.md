@@ -5,3 +5,6 @@ Proyecto de práctica para aprender Git
 - Colaborar en un proyecto de GitHub
 
 Autor: Adrián Rodríguez Ramírez
+
+## Ejercicio final
+Práctica de ramas, conflictos y etiquetas.
