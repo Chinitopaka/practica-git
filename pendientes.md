@@ -6,3 +6,4 @@
 - Tarea mía 2
 - Tarea de la compañera 2
 - Verificar la etiqueta de la versión final
+- Revisar pendientes urgentes antes de publicar
